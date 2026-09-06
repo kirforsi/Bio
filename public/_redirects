@@ -1,0 +1,7 @@
+# GitHub shortcuts
+# kisakay.com/gh/Bio -> https://github.com/Kisakay/Bio
+/gh/*  https://github.com/Kisakay/:splat  301
+
+# Gitea / self-hosted git shortcuts
+# kisakay.com/git/repo -> https://git.kisakay.com/k/repo
+/git/*  https://git.kisakay.com/k/:splat  301
