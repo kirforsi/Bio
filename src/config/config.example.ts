@@ -3,7 +3,7 @@ import type { ProfileConfigSource } from './schema'
 export const profileConfigExample: ProfileConfigSource = {
   content: {
     username: 'kisakay',
-    siteTitle: '@2h0 | Kisakay',
+    siteTitle: '@fufuh | Kisakay',
     enterButtonLabel: 'click here',
     enterButtonAriaLabel: 'Enter profile',
     audioPlayLabel: 'Play audio',
@@ -12,7 +12,7 @@ export const profileConfigExample: ProfileConfigSource = {
     bannerLabel: 'kisakay.com',
     bannerAlt: 'Kisakay banner',
     avatarAlt: 'Portrait of Kisakay',
-    handle: '@2h0',
+    handle: '@fufuh',
     displayName: 'Kisakay',
     pronouns: 'she / her',
     badgesAriaLabel: 'Discord badges',
@@ -34,7 +34,7 @@ export const profileConfigExample: ProfileConfigSource = {
   assets: {
     backgroundVideoPath: 'assets/background.mp4',
     bannerPath: 'assets/banner.jpg',
-    avatarPath: 'assets/pfp.jpg',
+    avatarPath: 'assets/pfp.png',
     songPath: 'assets/song.mp3',
   },
   socials: [

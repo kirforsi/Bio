@@ -40,7 +40,7 @@ You can change:
 You can also replace the files inside [public/assets](/home/kisakay/Documents/Code/GitHub/Kisakay/public/assets):
 
 - `banner.jpg`
-- `pfp.jpg`
+- `pfp.png`
 - `song.mp3`
 - `background.mp4`
 

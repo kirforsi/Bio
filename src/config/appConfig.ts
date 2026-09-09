@@ -30,7 +30,7 @@ interface AppConfig {
   themeStyles: Record<string, string>
 }
 
-const allowedIcons: SocialLink['icon'][] = ['discord', 'github', 'globe', 'youtube']
+const allowedIcons: SocialLink['icon'][] = ['discord', 'github', 'globe', 'youtube', 'linkedin']
 const fallbackProfileUsername = 'kisakay'
 
 function sanitizePath(path: string) {
