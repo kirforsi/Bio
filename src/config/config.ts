@@ -40,7 +40,7 @@ const profileConfig: ProfileConfigSource = {
   socials: [
     { label: 'Discord', icon: 'discord', url: 'https://discord.com/users/126874834910183424' },
     { label: 'GitHub', icon: 'github', url: 'https://github.com/Kisakay' },
-    { label: 'iHorizon', icon: 'globe', url: 'https://www.ihorizon.org' },
+    { label: 'iHorizon', icon: 'globe', url: 'https://www.anais-saraiva.pro' },
     { label: 'Linkedin', icon: 'linkedin', url: 'https://www.linkedin.com/in/anais-saraiva/' },
   ],
   badges: [
