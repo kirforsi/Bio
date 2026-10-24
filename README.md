@@ -11,7 +11,7 @@ Important:
 - GitHub Pages only hosts the frontend
 - the Go API in [server](/home/kisakay/Documents/Code/GitHub/Kisakay/server) cannot run on GitHub Pages
 - you do not need to host your own API to use this profile
-- the public API at `https://profile.kisakay.com` is meant to be reused and is the recommended stable option for Last.fm and the view counter
+- the public API at `https://pk.v.bzh` is meant to be reused and is the recommended stable option for Last.fm and the view counter
 
 ## 1. Fork the repo
 
@@ -86,7 +86,7 @@ In most cases, you do not need to host any API yourself.
 You can simply use the public project API:
 
 ```env
-VITE_API_BASE_URL=https://profile.kisakay.com
+VITE_API_BASE_URL=https://pk.v.bzh
 ```
 
 This API is stable and is enough to power:
@@ -118,7 +118,7 @@ In that mode, you do not need any backend at all.
 The simplest option is to keep using the public API:
 
 ```env
-VITE_API_BASE_URL=https://profile.kisakay.com
+VITE_API_BASE_URL=https://pk.v.bzh
 ```
 
 So you do not need to deploy the `server/` folder.
@@ -135,7 +135,7 @@ You can keep `VITE_API_BASE_URL` as-is to reuse the public API:
 
 ```yml
 env:
-  VITE_API_BASE_URL: https://profile.kisakay.com
+  VITE_API_BASE_URL: https://pk.v.bzh
   VITE_BASE_PATH: /
 ```
 
@@ -198,7 +198,7 @@ To host your own profile with this repo:
 2. edit [src/config/config.ts](/home/kisakay/Documents/Code/GitHub/Kisakay/src/config/config.ts) and `public/assets`
 3. set `VITE_BASE_PATH` for your GitHub Pages URL
 4. replace or remove [public/CNAME](/home/kisakay/Documents/Code/GitHub/Kisakay/public/CNAME)
-5. keep `VITE_API_BASE_URL=https://profile.kisakay.com` if you want to keep dynamic features
+5. keep `VITE_API_BASE_URL=https://pk.v.bzh` if you want to keep dynamic features
 6. push to `main`
 
-The key point is: GitHub Pages hosts the frontend, and `profile.kisakay.com` is enough for the API side in normal use.
+The key point is: GitHub Pages hosts the frontend, and `pk.v.bzh` is enough for the API side in normal use.

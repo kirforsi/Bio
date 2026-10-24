@@ -80,7 +80,7 @@ function resolveApiBaseUrl(configuredApiBaseUrl: string | undefined) {
     return window.location.origin
   }
 
-  return 'https://profile.kisakay.com'
+  return 'https://pk.v.bzh'
 }
 
 function sanitizeSocialLinks(value: SocialLink[]) {
