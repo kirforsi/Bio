@@ -19,7 +19,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      VITE_API_BASE_URL: https://pk.v.bzh
       VITE_BASE_PATH: /
     steps:
       - name: Checkout
